@@ -1,0 +1,11 @@
+1.- Cual es la principal diferencia entre la memoria FLASH y la memoria RAM?
+    - La diferencia es que la memoria RAM es volatil y la memoria FLASH es no volatil (los datos permanecen, aun apagando el microcontrolador)
+
+2.- Cual es la funcion del ADC dentro de un microcontrolador?
+    - Transformar señales fisicas continuas de voltaje en datos binarios discretos.
+
+3.- Que bloque del microcontrolador permite la comunicacion serial con una computadora?
+    - la interfaz USART
+
+4.- Que bloque utilizaria para controlar el encendido y apagado de un LED?
+    - PORT D (8b), puerto de entrada/salida programable. Contiene una parte de los GPIO, considerando que al utilizarlo, se perderia cualquier otra funcion del puerto seleccionado para el control del LED. 
